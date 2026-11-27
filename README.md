@@ -4,7 +4,6 @@ Deterministic, catalog-driven entity mention detection for Python. Link mentions
 catalog of entities by name and alias with token-aligned longest match, case and accent
 insensitivity, context-term disambiguation, and exact character offsets.
 
-![Python versions](https://img.shields.io/pypi/pyversions/trysac-entity-linker.svg)
 ![License](https://img.shields.io/badge/license-MIT-blue.svg)
 
 ## Why this library?
