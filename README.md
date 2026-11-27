@@ -4,7 +4,6 @@ Deterministic, catalog-driven entity mention detection for Python. Link mentions
 catalog of entities by name and alias with token-aligned longest match, case and accent
 insensitivity, context-term disambiguation, and exact character offsets.
 
-[![PyPI version](https://img.shields.io/pypi/v/trysac-entity-linker.svg)](https://pypi.org/project/trysac-entity-linker/)
 ![Python versions](https://img.shields.io/pypi/pyversions/trysac-entity-linker.svg)
 ![License](https://img.shields.io/badge/license-MIT-blue.svg)
 
@@ -26,8 +25,10 @@ pronouns, learned models, or nested mentions.
 
 ## Installation
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```bash
-pip install trysac-entity-linker
+pip install "git+https://github.com/Trysac/u216-entity-linker"
 ```
 
 Requires Python 3.10+. There are no runtime dependencies.
